@@ -1,5 +1,5 @@
 // BabyTracker Offline Service Worker (Hardened Same-Origin Static-Only Cache)
-const CACHE_NAME = 'babytracker-v4.3-offline';
+const CACHE_NAME = 'babytracker-v4.4-offline';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
