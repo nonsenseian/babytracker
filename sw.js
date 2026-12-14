@@ -1,5 +1,5 @@
 // BabyTracker Offline Service Worker (Hardened Same-Origin Static-Only Cache)
-const CACHE_NAME = 'babytracker-v4.2-offline';
+const CACHE_NAME = 'babytracker-v4.3-offline';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -74,7 +74,7 @@ self.addEventListener('fetch', (event) => {
         if (isSafeToCache) {
           const responseToCache = networkResponse.clone();
           caches.open(CACHE_NAME).then((cache) => {
-            cache.put(cacheKey, responseToCache).catch(() => {});
+            cache.put(cacheKey, responseToCache).catch(() => { });
           });
         }
         return networkResponse;
